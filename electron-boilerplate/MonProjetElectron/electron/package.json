@@ -1,16 +1,16 @@
 {
-  "name": "forege",
-  "productName": "forege",
+  "name": "mon_projet",
+  "productName": "nom_projet",
   "version": "2.0.0",
-  "description": "Outil ONF de traitement BDR FOREGE – Application desktop Electron + backend Python",
+  "description": "Application desktop Electron + backend",
   "author": {
     "name": "Jéros VIGAN",
-    "email": "jeros.vigan@onf.fr",
-    "organization": "ONF – Direction Territoriale"
+    "email": "jerosvigan@gmail.com",
+    "organization": "Direction Territoriale"
   },
-  "homepage": "https://mesguides.onf.fr/DT87/BDR",
+  "homepage": "#",
   "bugs": {
-    "email": "jeros.vigan@onf.fr"
+    "email": "jerosvigan@gmail.com"
   },
   "main": "main.js",
   "private": true,

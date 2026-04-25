@@ -3,9 +3,9 @@ class WelcomeModal extends HTMLElement {
     this.innerHTML = `<dialog id="modal" class="modal modal-bottom sm:modal-middle">
         <div class="modal-box max-w-2xl">
 
-            <h3 class="font-bold text-lg mb-2">Bienvenue sur FOREGE</h3>
+            <h3 class="font-bold text-lg mb-2">Bienvenue sur </h3>
             <p class="text-sm opacity-80 mb-4">
-                Application de traitement BDR pour l’ONF. Merci de respecter les règles ci-dessous pour un
+                Application de traitement. Merci de respecter les règles ci-dessous pour un
                 fonctionnement optimal.
             </p>
 
@@ -14,7 +14,7 @@ class WelcomeModal extends HTMLElement {
                     <h4 class="font-semibold">⚙️ Fonctionnement</h4>
                     <ul class="list-disc ml-5">
                         <li>Sélectionnez une agence</li>
-                        <li>Chargez le fichier RDF <i class="text-xs text-orange-100">(ued_tenement_from_ugs_dtmm.xlsx produit via FME sur le SILO)</i></li>
+                        <li>Chargez le fichier  <i class="text-xs text-orange-100">(ued_tenement_from_ugs_dtmm.xlsx produit via FME sur le SILO)</i></li>
                         <li>Choisissez les dossiers d’entrée et de sortie</li>
                         <li>Lancez le traitement</li>
                     </ul>
@@ -23,7 +23,7 @@ class WelcomeModal extends HTMLElement {
                 <div>
                     <h4 class="font-semibold">📌 Règles à respecter</h4>
                     <ul class="list-disc ml-5">
-                        <li>Format RDF obligatoire (.xlsx)</li>
+                        <li>Format obligatoire (.xlsx)</li>
                         <li>Ne pas modifier les fichiers en cours de traitement</li>
                         <li>Vérifier les chemins sélectionnés</li>
                     </ul>

@@ -1,7 +1,18 @@
 {
   "name": "mon_projet",
+  "productName": "nom_projet",
+  "version": "2.0.0",
+  "description": "Application desktop Electron + backend",
+  "author": {
+    "name": "Jéros VIGAN",
+    "email": "jerosvigan@gmail.com",
+    "organization": "Direction Territoriale"
+  },
+  "homepage": "#",
+  "bugs": {
+    "email": "jerosvigan@gmail.com"
+  },
   "private": true,
-  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "remove:target": "powershell -Command Remove-Item -Recurse -Force .\\src-tauri\\target",
