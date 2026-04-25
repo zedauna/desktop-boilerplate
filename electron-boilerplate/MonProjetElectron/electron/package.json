@@ -1,0 +1,69 @@
+{
+  "name": "forege",
+  "productName": "forege",
+  "version": "2.0.0",
+  "description": "Outil ONF de traitement BDR FOREGE – Application desktop Electron + backend Python",
+  "author": {
+    "name": "Jéros VIGAN",
+    "email": "jeros.vigan@onf.fr",
+    "organization": "ONF – Direction Territoriale"
+  },
+  "homepage": "https://mesguides.onf.fr/DT87/BDR",
+  "bugs": {
+    "email": "jeros.vigan@onf.fr"
+  },
+  "main": "main.js",
+  "private": true,
+  "type": "commonjs",
+  "license": "Proprietary",
+  "scripts": {
+    "start": "npm run build:css && electron-forge start",
+    "make": "npm run build:css && electron-forge make",
+    "package": "npm run build:css && electron-forge package",
+    "build:css": "tailwindcss -i src/input.css -o src/public/output.css"
+  },
+  "config": {
+    "forge": {
+      "packagerConfig": {
+        "asar": true,
+        "icon": "./src/assets/images/peuplement",
+        "extraResource": [
+          "../backend/dist/backend.exe",
+          "src/assets",
+          "src/public",
+          "src/components"
+        ],
+        "ignore": [
+          "^/backend/venv",
+          "^/backend/__pycache__",
+          "\\.git",
+          "\\.map"
+        ]
+      },
+      "makers": [
+        {
+          "name": "@electron-forge/maker-zip",
+          "platforms": [
+            "win32"
+          ]
+        }
+      ]
+    }
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^7.11.1",
+    "@electron-forge/maker-deb": "^7.11.1",
+    "@electron-forge/maker-rpm": "^7.11.1",
+    "@electron-forge/maker-zip": "^7.11.1",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.11.1",
+    "@electron-forge/plugin-fuses": "^7.11.1",
+    "@electron/fuses": "^1.8.0",
+    "electron": "^41.2.1"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "daisyui": "^5.5.19",
+    "electron-squirrel-startup": "^1.0.1",
+    "tailwindcss": "^4.2.2"
+  }
+}

@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light, dark, corporate, cupcake, bumblebee, emerald, synthwave, halloween, forest, aqua;
+  darkTheme: corporate;
+}

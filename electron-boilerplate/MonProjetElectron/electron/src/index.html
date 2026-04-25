@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="jerosweb.com / Jeros VIGAN" />
+    <meta name="keywords" content="FOREGE - BDR - Traitement des peuplements">
+    <meta name="description" content="FOREGE – Traitement BDR">
+    <title>FOREGE – Traitement BDR</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'">
+    <link rel="stylesheet" type="text/css" href="./public/output.css">
+    <script type="module" src="/components/index.js" defer> </script>
+</head>
+
+<body class="bg-base-200 min-h-screen flex flex-col">
+    <!-- 🔵 MODAL INFO -->
+    <welcome-modal></welcome-modal>
+
+    <!-- 🔷 HEADER -->
+    <header></header>
+
+    <!-- 🔷 MAIN -->
+    <main class="flex-1 p-6 grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <!-- 🟢 FORMULAIRE -->
+        <section class="card bg-base-100 shadow-xl p-6">
+            <h2 class="text-lg font-semibold mb-4">Paramètres</h2>
+
+            <!-- Agence -->
+            <label class="label">Agence</label>
+            <select id="agence" class="select select-bordered w-full">
+                <option value="">Sélectionnez</option>
+                <option>8720</option>
+                <option>8730</option>
+                <option>8735</option>
+                <option>8745</option>
+                <option>8760</option>
+                <option>8765</option>
+                <option>8770</option>
+                <option>8775</option>
+                <option>8790</option>
+            </select>
+
+            <!-- RDF -->
+            <label class="label mt-4">Fichier RDF Tènement <i
+                    class="text-xs text-orange-100">(ued_tenement_from_ugs_dtmm.xlsx produit via FME sur le
+                    SILO)</i></label>
+            <button id="btnRdf" class="btn btn-outline btn-sm">Choisir fichier</button>
+            <p id="rdfPath" class="flex items-center gap-2 text-sm">
+                <span class="rdfIcon">📄</span>
+                <span class="rdfText"></span>
+            </p>
+
+            <!-- Input -->
+            <label class="label mt-4">Dossier d’entrée <i class="text-xs text-orange-100">(les fichiers au format TXT,
+                    voir avec K. Lydie)</i> </label>
+            <button id="btnIn" class="btn btn-outline btn-sm">Choisir dossier</button>
+            <p id="pathIn" class="flex items-center gap-2 text-sm">
+                <span class="rdfIcon">📄</span>
+                <span class="rdfText"></span>
+            </p>
+
+            <!-- Output -->
+            <label class="label mt-4">Dossier de sortie <i class="text-xs text-orange-100">(pour stocker des classeurs
+                    issus du traitement)</i></label>
+            <button id="btnOut" class="btn btn-outline btn-sm">Choisir dossier</button>
+            <p id="pathOut" class="flex items-center gap-2 text-sm">
+                <span class="rdfIcon">📄</span>
+                <span class="rdfText"></span>
+            </p>
+
+            <!-- Run -->
+            <button id="run" class="btn btn-primary mt-6 w-full">
+                ▶ Lancer le traitement
+            </button>
+        </section>
+
+        <!-- 🔵 LOGS & PROGRESSION -->
+        <logger></logger>
+    </main>
+
+    <!-- 🔷 FOOTER -->
+    <footer></footer>
+
+    <!-- 🔷 SCRIPT -->
+    <script src="./script.js"></script>
+    <script src="./renderer.js"></script>
+
+</body>
+
+</html>
