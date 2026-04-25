@@ -1,0 +1,63 @@
+# Boilerplate Tauri
+
+Ce projet fournit une structure de base pour créer une application Tauri moderne
+avec un frontend Vite + TailwindCSS + DaisyUI. Le backend est libre : vous pouvez
+utiliser Rust, Go, Python, Node ou tout autre langage.
+
+## Structure du projet
+
+boilerplate-tauri/
+  src/                     -> Frontend (Vite)
+    index.html
+    input.css
+    renderer.js
+    components/
+      Modal.js
+      Logger.js
+      Header.js
+      Footer.js
+      Layout.js
+    assets/images/
+
+  backend/                 -> Backend libre (Rust, Go, Python, etc.)
+    README.md
+
+  src-tauri/               -> Code Tauri (Rust)
+    src/
+      main.rs
+      backend.rs
+    tauri.conf.json
+    Cargo.toml
+
+  package.json
+  vite.config.js
+  tailwind.config.js
+  postcss.config.cjs
+
+## Installation
+
+1. Installer les dépendances frontend :
+   npm install
+
+2. Installer les dépendances Tauri :
+   cargo build
+
+3. Lancer l'application en mode développement :
+   npm run tauri dev
+
+## Build
+
+Pour générer un exécutable :
+   npm run tauri build
+
+## Personnalisation
+
+- Le backend peut être remplacé par n'importe quel langage.
+- Le frontend utilise Vite, TailwindCSS et DaisyUI.
+- Les composants sont pré-créés pour accélérer le développement.
+- Le dossier src-tauri contient la configuration Tauri minimale.
+
+## Objectif
+
+Fournir une base propre, modulaire et extensible pour démarrer rapidement
+une application Tauri sans réécrire la structure à chaque projet.

@@ -1,0 +1,62 @@
+# Boilerplate Electron.js
+
+Ce projet fournit une structure de base pour créer une application Electron.js
+moderne avec un frontend Vite + TailwindCSS. Le backend est libre : Rust, Go,
+Python, Node ou autre.
+
+## Structure du projet
+
+electron-boilerplate/
+  electron/                -> Code Electron
+    main.js
+    preload.js
+    package.json
+    tailwind.config.js
+    src/
+
+  backend/                 -> Backend libre (Rust, Go, Python, etc.)
+    README.md
+
+  src/                     -> Frontend (Vite)
+    index.html
+    input.css
+    renderer.js
+    components/
+      Modal.js
+      Logger.js
+      Header.js
+      Footer.js
+      Layout.js
+    assets/images/
+
+  package.json
+  vite.config.js
+
+## Installation
+
+1. Installer les dépendances frontend :
+   npm install
+
+2. Installer les dépendances Electron :
+   cd electron
+   npm install
+
+3. Lancer l'application en mode développement :
+   npm run dev
+
+## Build
+
+Pour générer un exécutable Electron :
+   npm run build
+
+## Personnalisation
+
+- Le backend peut être remplacé par n'importe quel langage.
+- Le frontend utilise Vite et TailwindCSS.
+- Les composants sont pré-créés pour accélérer le développement.
+- Le dossier electron contient la configuration Electron minimale.
+
+## Objectif
+
+Fournir une base propre, modulaire et extensible pour démarrer rapidement
+une application Electron sans réécrire la structure à chaque projet.

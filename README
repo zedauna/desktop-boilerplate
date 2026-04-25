@@ -1,0 +1,142 @@
+# Multi-Boilerplate Desktop Apps
+Ce dépôt contient deux boilerplates complets pour créer rapidement des applications
+desktop modernes : un basé sur Tauri, l'autre basé sur Electron.js. Les deux
+boilerplates utilisent un frontend Vite + TailwindCSS et laissent le backend libre
+(Rust, Go, Python, Node, etc.).
+
+Ce dépôt inclut également des scripts Node.js permettant de générer automatiquement
+de nouveaux projets basés sur ces boilerplates.
+
+------------------------------------------------------------
+1. Contenu du dépôt
+------------------------------------------------------------
+
+boilerplate-tauri/
+    Structure complète pour une application Tauri
+    Frontend : Vite + TailwindCSS + DaisyUI
+    Backend : libre (Rust, Go, Python, etc.)
+    Code Tauri minimal (Rust)
+
+boilerplate-electron/
+    Structure complète pour une application Electron.js
+    Frontend : Vite + TailwindCSS
+    Backend : libre
+    Code Electron minimal (main.js + preload.js)
+
+scripts/
+    create-tauri-boilerplate.js
+    create-electron-boilerplate.js
+    Scripts Node.js permettant de générer automatiquement
+    de nouveaux projets Tauri ou Electron.
+
+------------------------------------------------------------
+2. Objectif du dépôt
+------------------------------------------------------------
+
+Ce dépôt sert de base pour créer rapidement des applications desktop modernes,
+sans avoir à reconstruire la structure à chaque projet.
+
+Il permet :
+- de standardiser les architectures
+- de réutiliser les composants frontend
+- de garder un backend interchangeable
+- de démarrer un projet en quelques secondes
+- de maintenir une cohérence entre Tauri et Electron
+
+------------------------------------------------------------
+3. Boilerplate Tauri
+------------------------------------------------------------
+
+Technologies :
+- Tauri (Rust)
+- Vite
+- TailwindCSS
+- DaisyUI
+- Backend libre
+
+Structure :
+  src/                     -> Frontend
+  backend/                 -> Backend libre
+  src-tauri/               -> Code Tauri
+  package.json
+  vite.config.js
+  tailwind.config.js
+  postcss.config.cjs
+
+Commandes :
+  npm install
+  npm run tauri dev
+  npm run tauri build
+
+------------------------------------------------------------
+4. Boilerplate Electron.js
+------------------------------------------------------------
+
+Technologies :
+- Electron.js
+- Vite
+- TailwindCSS
+- Backend libre
+
+Structure :
+  electron/                -> Code Electron
+  backend/                 -> Backend libre
+  src/                     -> Frontend
+  package.json
+  vite.config.js
+
+Commandes :
+  npm install
+  cd electron && npm install
+  npm run dev
+  npm run build
+
+------------------------------------------------------------
+5. Générateurs de projets
+------------------------------------------------------------
+
+Les scripts Node.js permettent de créer automatiquement un nouveau projet :
+
+Créer un projet Tauri :
+  node scripts/create-tauri-boilerplate.js MonProjetTauri
+
+Créer un projet Electron :
+  node scripts/create-electron-boilerplate.js MonProjetElectron
+
+Ces scripts génèrent :
+- la structure complète
+- les dossiers frontend
+- les composants
+- les fichiers de configuration
+- un backend vide prêt à accueillir n'importe quel langage
+
+------------------------------------------------------------
+6. Backend libre
+------------------------------------------------------------
+
+Les deux boilerplates sont conçus pour fonctionner avec n'importe quel backend :
+- Rust
+- Go
+- Python (Nuitka, PyInstaller…)
+- Node.js
+- ou autre
+
+Le dossier backend/ est volontairement vide, avec un simple README.
+
+------------------------------------------------------------
+7. Personnalisation
+------------------------------------------------------------
+
+Vous pouvez adapter :
+- les composants frontend
+- les thèmes Tailwind/DaisyUI
+- la configuration Vite
+- la configuration Tauri ou Electron
+- les scripts de build backend
+- les scripts de génération
+
+------------------------------------------------------------
+8. Licence
+------------------------------------------------------------
+
+Libre d'utilisation et de modification.
